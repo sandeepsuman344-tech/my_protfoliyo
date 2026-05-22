@@ -10,7 +10,7 @@ function Projects() {
         "A modern personal portfolio built using React, Tailwind CSS and Framer Motion. Features dark theme, animations, interactive UI and AI-powered concepts.",
       image: "/sandeep3.png",
       tech: ["React", "Tailwind CSS", "Framer Motion"],
-      github: "https://github.com/yourgithub",
+      github: "https://my-protfoliyo-ten.vercel.app/",
       demo: "https://your-demo-link.com",
       featured: true,
     },
